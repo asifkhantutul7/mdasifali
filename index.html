@@ -2,345 +2,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#111318">
-  <meta name="description" content="Asif Ali - Flutter Developer Portfolio">
-  <title>Asif Ali | Flutter Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Md Asif Ali - Software Developer Portfolio">
+    <title>Md Asif Ali | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="header">
-    <div class="container nav-wrapper">
-      <a href="#home" class="logo">ASIF<span>.</span></a>
+    <header class="navbar">
+        <a href="#home" class="logo">AA<span>.</span></a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-      </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            ☰
+        </button>
 
-      <nav class="nav" id="nav">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-      </nav>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-      <a href="#contact" class="nav-contact">Contact Me ↗</a>
-    </div>
-  </header>
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">HELLO, I'M</span>
+                <h1>Md Asif <span>Ali</span></h1>
+                <h2>Software Developer</h2>
+                <p>
+                    I build mobile applications and explore modern technologies
+                    to create useful digital experiences.
+                </p>
 
-  <main>
-
-    <!-- HERO -->
-    <section class="hero container" id="home">
-      <div class="hero-content">
-        <span class="eyebrow">
-          <span class="status-dot"></span>
-          FLUTTER DEVELOPER
-        </span>
-
-        <h1>
-          Hi, I'm <span class="accent">Asif Ali.</span><br>
-          I build mobile<br>
-          applications.
-        </h1>
-
-        <p>
-          A Computer Science student and Flutter Developer focused on
-          building practical mobile applications using Flutter, Dart and Firebase.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#projects" class="btn-primary">View My Projects ↗</a>
-          <a href="#contact" class="btn-outline">Contact Me</a>
-        </div>
-
-        <div class="hero-location">
-          <span>Based in Dhaka, Bangladesh</span>
-          <span class="location-line"></span>
-        </div>
-      </div>
-
-      <div class="hero-card">
-        <div class="profile-placeholder">
-          <span>AA</span>
-        </div>
-        <div class="profile-info">
-          <h3>Asif Ali</h3>
-          <p>Flutter Developer</p>
-        </div>
-        <div class="profile-bottom">
-          <span>SOFTWARE DEVELOPMENT</span>
-          <span>01 / 01</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section container" id="about">
-      <div class="section-heading">
-        <span class="section-number">01</span>
-        <h2>About Me</h2>
-      </div>
-
-      <div class="about-content">
-        <h3>
-          Interested in building useful software and
-          improving my development skills.
-        </h3>
-
-        <div class="about-description">
-          <p>
-            I'm Asif Ali, a Diploma student in Computer Science & Technology
-            with an interest in mobile application development.
-          </p>
-          <p>
-            I work with Flutter, Dart and Firebase to develop mobile
-            applications. I enjoy learning new concepts, solving development
-            problems and working on practical projects.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <span class="section-number">02</span>
-          <h2>Technical Skills</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-item">
-            <span class="skill-icon">F</span>
-            <div>
-              <h3>Flutter</h3>
-              <p>Mobile Application Development</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View Projects</a>
+                    <a href="#contact" class="btn outline-btn">Contact Me</a>
+                </div>
             </div>
-          </div>
 
-          <div class="skill-item">
-            <span class="skill-icon">D</span>
-            <div>
-              <h3>Dart</h3>
-              <p>Programming Language</p>
+            <div class="hero-image">
+                <div class="profile-frame">
+                    <img src="images/asif.jpg" alt="Asif Ali"
+                         class="profile-image"
+                         onerror="this.style.display='none'; this.parentElement.classList.add('no-image');">
+                </div>
             </div>
-          </div>
+        </section>
 
-          <div class="skill-item">
-            <span class="skill-icon">Fb</span>
-            <div>
-              <h3>Firebase</h3>
-              <p>Authentication & Firestore</p>
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span>GET TO KNOW ME</span>
+                <h2>About <strong>Me</strong></h2>
             </div>
-          </div>
 
-          <div class="skill-item">
-            <span class="skill-icon">A</span>
-            <div>
-              <h3>Android Studio</h3>
-              <p>Application Development IDE</p>
+            <div class="about-card">
+                <p>
+                    I am a Computer Science and Technology student interested
+                    in software development and mobile application development.
+                    I work with Flutter and Firebase to build practical
+                    applications and improve my development skills.
+                </p>
             </div>
-          </div>
+        </section>
 
-          <div class="skill-item">
-            <span class="skill-icon">G</span>
-            <div>
-              <h3>Git & GitHub</h3>
-              <p>Version Control</p>
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <span>WHAT I WORK WITH</span>
+                <h2>My <strong>Skills</strong></h2>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- PROJECTS -->
-    <section class="section container" id="projects">
-      <div class="section-heading">
-        <span class="section-number">03</span>
-        <h2>Selected Projects</h2>
-      </div>
-
-      <p class="section-intro">
-        Some of the software projects I have worked on.
-      </p>
-
-      <div class="projects-grid">
-
-        <article class="project-card">
-          <div class="project-preview preview-tv">
-            <span class="preview-label">01 / MOBILE APP</span>
-            <div class="preview-content">
-              <span class="preview-logo">CRITICX</span>
-              <div class="preview-screen">
-                <span>TV</span>
-              </div>
-              <div class="preview-lines">
-                <i></i><i></i><i></i>
-              </div>
+            <div class="skills-grid">
+                <div class="skill-card">Flutter</div>
+                <div class="skill-card">Dart</div>
+                <div class="skill-card">Firebase</div>
+                <div class="skill-card">Firestore</div>
+                <div class="skill-card">Android Studio</div>
+                <div class="skill-card">Git & GitHub</div>
             </div>
-          </div>
+        </section>
 
-          <div class="project-details">
-            <span class="project-type">ENTERTAINMENT APPLICATION</span>
-            <h3>CriticX TV</h3>
-            <p>
-              An IPTV and entertainment application developed with Flutter,
-              featuring Firebase integration.
-            </p>
-            <div class="tags">
-              <span>Flutter</span>
-              <span>Dart</span>
-              <span>Firebase</span>
+        <section class="section" id="experience">
+            <div class="section-heading">
+                <span>MY JOURNEY</span>
+                <h2>Experience</h2>
             </div>
-            <a href="https://criticxtv.online" target="_blank" rel="noopener noreferrer" class="project-link">
-              View Project ↗
-            </a>
-          </div>
-        </article>
 
-        <article class="project-card">
-          <div class="project-preview preview-video">
-            <span class="preview-label">02 / MOBILE APP</span>
-            <div class="video-preview">
-              <div class="video-play">▶</div>
-              <span>SHORT VIDEO</span>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-content">
+                        <h3>Flutter Intern</h3>
+                        <h4>Mactech Solution</h4>
+                        <p>Internship experience in Flutter development.</p>
+                    </div>
+                </div>
             </div>
-          </div>
+        </section>
 
-          <div class="project-details">
-            <span class="project-type">VIDEO PLATFORM</span>
-            <h3>CriticX Short Video</h3>
-            <p>
-              A short-video application project focused on video content
-              and user interaction.
-            </p>
-            <div class="tags">
-              <span>Flutter</span>
-              <span>Firebase</span>
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <span>MY RECENT WORK</span>
+                <h2>Featured <strong>Projects</strong></h2>
             </div>
-            <span class="project-status">PERSONAL PROJECT</span>
-          </div>
-        </article>
 
-        <article class="project-card">
-          <div class="project-preview preview-arena">
-            <span class="preview-label">03 / GAMING</span>
-            <div class="arena-logo">CX</div>
-            <span class="arena-title">ARENA</span>
-          </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-number">01</div>
+                    <h3>CriticX TV</h3>
+                    <p>A Flutter-based live TV and entertainment application.</p>
+                    <span class="project-tech">Flutter · Firebase</span>
+                    <a href="https://criticxtv.online" target="_blank">Visit Website ↗</a>
+                </article>
 
-          <div class="project-details">
-            <span class="project-type">GAMING PLATFORM</span>
-            <h3>CriticX Arena</h3>
-            <p>
-              A gaming-related project with a coin-based feature
-              and Firebase integration.
-            </p>
-            <div class="tags">
-              <span>Flutter</span>
-              <span>Firebase</span>
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <h3>CriticX Short Video Platform</h3>
+                    <p>A short-video application project.</p>
+                    <span class="project-tech">Flutter · Firebase</span>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <h3>CriticX Arena</h3>
+                    <p>A gaming-related digital platform project.</p>
+                    <span class="project-tech">Flutter · Firebase</span>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">04</div>
+                    <h3>CriticX Nihongo</h3>
+                    <p>A Japanese language learning project.</p>
+                    <span class="project-tech">Flutter</span>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">05</div>
+                    <h3>My CPI</h3>
+                    <p>A student-focused application project.</p>
+                    <span class="project-tech">Flutter</span>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">06</div>
+                    <h3>CriticX Outfitters</h3>
+                    <p>A clothing and jersey-related project.</p>
+                    <span class="project-tech">Digital Platform</span>
+                </article>
             </div>
-            <a href="https://arena.criticx.live" target="_blank" rel="noopener noreferrer" class="project-link">
-              View Project ↗
-            </a>
-          </div>
-        </article>
+        </section>
 
-        <article class="project-card">
-          <div class="project-preview preview-cpi">
-            <span class="preview-label">04 / EDUCATION</span>
-            <div class="cpi-logo">C</div>
-            <span class="cpi-title">MY CPI</span>
-          </div>
-
-          <div class="project-details">
-            <span class="project-type">STUDENT APPLICATION</span>
-            <h3>My CPI</h3>
-            <p>
-              A student-focused application project developed
-              for academic-related use.
-            </p>
-            <div class="tags">
-              <span>Flutter</span>
-              <span>Mobile App</span>
+        <section class="section" id="education">
+            <div class="section-heading">
+                <span>ACADEMIC BACKGROUND</span>
+                <h2>Education</h2>
             </div>
-            <span class="project-status">PERSONAL PROJECT</span>
-          </div>
-        </article>
 
-      </div>
-    </section>
-
-    <!-- EDUCATION & EXPERIENCE -->
-    <section class="section journey-section" id="experience">
-      <div class="container">
-        <div class="section-heading">
-          <span class="section-number">04</span>
-          <h2>Education & Experience</h2>
-        </div>
-
-        <div class="journey-grid">
-          <div class="journey-column">
-            <h3>Education</h3>
-
-            <div class="journey-item">
-              <span class="journey-dot"></span>
-              <span class="journey-label">DIPLOMA</span>
-              <h4>Computer Science & Technology</h4>
-              <p>CPI Polytechnic Institute</p>
-              <small>Mirpur, Dhaka</small>
+            <div class="education-card">
+                <span class="education-label">DIPLOMA</span>
+                <h3>Diploma in Computer Science & Technology</h3>
+                <p>CPI Polytechnic Institute</p>
+                <span>Currently Studying</span>
             </div>
-          </div>
+        </section>
 
-          <div class="journey-column">
-            <h3>Experience</h3>
-
-            <div class="journey-item">
-              <span class="journey-dot"></span>
-              <span class="journey-label">INTERNSHIP</span>
-              <h4>Flutter Development Intern</h4>
-              <p>Mactech Solution</p>
-              <small>Flutter Application Development</small>
+        <section class="section" id="contact">
+            <div class="section-heading">
+                <span>GET IN TOUCH</span>
+                <h2>Contact <strong>Me</strong></h2>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-      <div class="container contact-content">
-        <span class="contact-label">05 / CONTACT</span>
-        <h2>Let's work<br><span>together.</span></h2>
-        <p>
-          Interested in working together or discussing a project?
-          Feel free to get in touch.
-        </p>
+            <div class="contact-card">
+                <p>Have a project or an opportunity to discuss?</p>
+                <a href="mailto:YOUR_EMAIL@example.com" class="btn primary-btn">
+                    Send Email
+                </a>
+            </div>
+        </section>
+    </main>
 
-        <a href="mailto:YOUR_EMAIL@example.com" class="contact-button">
-          Email Me ↗
-        </a>
-      </div>
-    </section>
+    <footer>
+        <a href="#home" class="logo">AA<span>.</span></a>
+        <p>© <span id="currentYear"></span> Md Asif Ali. All rights reserved.</p>
+    </footer>
 
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-content">
-      <a href="#home" class="logo">ASIF<span>.</span></a>
-      <p>© <span id="year"></span> Asif Ali. All rights reserved.</p>
-      <a href="#home">Back to top ↑</a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

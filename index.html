@@ -6,13 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080b10">
   <meta name="description" content="Asif Ali — Developer, App Creator and Founder of CriticX.">
-  <title>Asif Ali | Developer & App Creator</title>
+  <title>Asif Ali | Developer & Creator</title>
 
-  <link rel="icon" type="image/jpeg" href="images/asif.jpg">
-  
+  <link rel="icon" href="images/asif.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,293 +19,499 @@
 <body>
 
 <header class="navbar">
-  <a href="#home" class="logo" aria-label="Asif Ali Home">A<span>.</span> ASIF ALI</a>
+  <a href="#home" class="brand">
+    <span class="brand-mark">A<span>.</span></span>
+    <span class="brand-name">ASIF ALI</span>
+  </a>
 
   <button class="menu-btn" id="menuBtn"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-          aria-controls="nav">☰</button>
+    aria-label="Open navigation"
+    aria-expanded="false"
+    aria-controls="nav">
+    <span></span>
+    <span></span>
+  </button>
 
   <nav id="nav">
-    <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#journey">Journey</a>
-    <a href="#community">Community</a>
     <a href="#contact">Contact</a>
   </nav>
 
-  <a class="nav-contact" href="#contact">Let's Talk ↗</a>
+  <a href="#contact" class="nav-cta">
+    Let's Connect <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </a>
 </header>
 
 <main>
 
-  <!-- HERO -->
+  <!-- HERO SECTION -->
   <section class="hero container" id="home">
-    <div class="hero-content">
-      <p class="eyebrow">HELLO, I'M</p>
-      <h1>ASIF <span>ALI</span></h1>
 
-      <h3>Developer <i>•</i> App Creator <i>•</i> Founder of CriticX</h3>
+    <div class="hero-copy">
 
-      <p class="muted hero-text">
-        I build digital experiences, mobile applications and creative projects.
-        I love learning new technologies and turning ideas into reality.
+      <div class="availability">
+        <span class="status-dot"></span>
+        BUILDING IDEAS INTO REALITY
+      </div>
+
+      <p class="eyebrow">HELLO, I'M ASIF ALI</p>
+
+      <h1>
+        Creating useful<br>
+        <span>digital experiences.</span>
+      </h1>
+
+      <p class="hero-description">
+        Developer, app creator and founder of CriticX.
+        I enjoy turning ideas into practical digital products
+        through technology, creativity and continuous learning.
       </p>
 
-      <div class="actions">
-        <a href="#projects" class="btn primary">Explore My Projects ↘</a>
-        <a href="#about" class="btn secondary">About Me</a>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          Explore Projects <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+          Get In Touch <i class="fa-regular fa-paper-plane"></i>
+        </a>
       </div>
+
+      <div class="hero-meta">
+        <div>
+          <strong>06+</strong>
+          <span>Projects & Concepts</span>
+        </div>
+
+        <div class="meta-divider"></div>
+
+        <div>
+          <strong>CriticX</strong>
+          <span>Independent Brand</span>
+        </div>
+      </div>
+
     </div>
 
-    <div class="hero-art" aria-label="Asif Ali developer artwork">
-      <div class="orbit"></div>
+    <div class="hero-visual">
 
-      <div class="profile-circle">
+      <div class="visual-glow"></div>
+      <div class="visual-grid"></div>
+
+      <div class="portrait-frame">
         <img src="images/asif.jpg" alt="Asif Ali" class="profile-image">
-        <small>CREATE. BUILD. GROW.</small>
+
+        <div class="portrait-caption">
+          <span>ASIF ALI</span>
+          <small>DEVELOPER & CREATOR</small>
+        </div>
       </div>
 
-      <div class="floating-code">&lt; / &gt;</div>
-      <div class="floating-text">DREAM<br>BUILD<br>REPEAT</div>
+      <div class="float-card code-card">
+        <span class="float-icon">&lt;/&gt;</span>
+        <div>
+          <b>Build</b>
+          <small>With Purpose</small>
+        </div>
+      </div>
+
+      <div class="float-card idea-card">
+        <i class="fa-regular fa-lightbulb"></i>
+        <div>
+          <b>Ideas</b>
+          <small>To Products</small>
+        </div>
+      </div>
+
+      <div class="visual-index">01 <span>—</span> PORTFOLIO</div>
+
+    </div>
+
+  </section>
+
+  <!-- FOCUS STRIP -->
+  <section class="trust-strip">
+    <div class="container trust-inner">
+
+      <span>FOCUSED ON</span>
+
+      <b><i class="fa-solid fa-mobile-screen-button"></i> App Development</b>
+      <b><i class="fa-solid fa-layer-group"></i> Digital Products</b>
+      <b><i class="fa-solid fa-lightbulb"></i> Creative Ideas</b>
+      <b><i class="fa-solid fa-people-group"></i> Community Projects</b>
+
     </div>
   </section>
 
   <!-- ABOUT -->
   <section class="section container" id="about">
+
     <div class="section-heading">
-      <p class="eyebrow">GET TO KNOW ME</p>
+      <p class="eyebrow">A LITTLE INTRODUCTION</p>
       <h2>About <span>Me</span></h2>
     </div>
 
-    <div class="about-grid">
-      <div class="about-card">
-        <div class="about-symbol">A.</div>
-        <h3>Ideas into Reality</h3>
-        <p class="muted">Learning, building and creating through technology.</p>
-      </div>
+    <div class="about-layout">
 
-      <div class="about-text">
+      <div class="about-lead panel">
+        <span class="quote-mark">“</span>
+
+        <h3>
+          Curious by nature.<br>
+          <span>Driven to create.</span>
+        </h3>
+
         <p>
-          I'm Asif Ali, a Diploma in Computer Science & Technology student
-          at CPI Polytechnic, Mirpur, Dhaka, Bangladesh.
+          I believe every useful product starts with a simple idea
+          and the willingness to keep improving it.
         </p>
 
-        <p>
-          I work on mobile applications, web projects, entertainment platforms
-          and community initiatives under the CriticX brand.
-          My goal is to keep learning and build useful digital products.
+        <div class="about-signature">
+          ASIF ALI <span>—</span> DHAKA, BANGLADESH
+        </div>
+      </div>
+
+      <div class="about-details">
+
+        <p class="about-paragraph">
+          I'm Asif Ali, a Diploma in Computer Science & Technology
+          student at CPI Polytechnic, Mirpur, Dhaka, Bangladesh.
+        </p>
+
+        <p class="muted">
+          I work on mobile applications, web projects, entertainment
+          platforms and community initiatives under the CriticX brand.
+          My goal is to keep learning new technologies and build
+          digital products that are useful and accessible.
         </p>
 
         <div class="info-grid">
-          <div><small>Name</small><strong>Asif Ali</strong></div>
-          <div><small>Location</small><strong>Dhaka, Bangladesh</strong></div>
-          <div><small>Education</small><strong>Diploma in CST</strong></div>
-          <div><small>Brand</small><strong>CriticX</strong></div>
+
+          <div class="info-item">
+            <span>NAME</span>
+            <strong>Asif Ali</strong>
+          </div>
+
+          <div class="info-item">
+            <span>LOCATION</span>
+            <strong>Dhaka, Bangladesh</strong>
+          </div>
+
+          <div class="info-item">
+            <span>EDUCATION</span>
+            <strong>Diploma in CST</strong>
+          </div>
+
+          <div class="info-item">
+            <span>BRAND</span>
+            <strong>CriticX</strong>
+          </div>
+
         </div>
       </div>
+
     </div>
+
   </section>
 
   <!-- SKILLS -->
-  <section class="section container" id="skills">
-    <div class="section-heading">
-      <p class="eyebrow">MY TOOLKIT</p>
-      <h2>Skills & <span>Technologies</span></h2>
-      <p class="muted">Technologies and tools I work with and continue to learn.</p>
-    </div>
+  <section class="section section-soft" id="skills">
 
-    <div class="skills-grid">
-      <div class="skill"><span>ϟ</span><b>Flutter</b></div>
-      <div class="skill"><span>D</span><b>Dart</b></div>
-      <div class="skill"><span>🔥</span><b>Firebase</b></div>
-      <div class="skill"><span>JS</span><b>JavaScript</b></div>
-      <div class="skill"><span>5</span><b>HTML</b></div>
-      <div class="skill"><span>3</span><b>CSS</b></div>
-      <div class="skill"><span>⌘</span><b>UI Design</b></div>
-      <div class="skill"><span>⚙</span><b>App Development</b></div>
+    <div class="container">
+
+      <div class="section-heading">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Skills & <span>Technologies</span></h2>
+
+        <p class="section-intro">
+          Tools and technologies I use while learning,
+          experimenting and building.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div>
+            <h3>Flutter</h3>
+            <p>Cross-platform app development</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <div>
+            <h3>Dart</h3>
+            <p>Application programming</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-fire"></i></div>
+          <div>
+            <h3>Firebase</h3>
+            <p>Backend and app services</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <div>
+            <h3>JavaScript</h3>
+            <p>Web interactivity</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <div>
+            <h3>HTML</h3>
+            <p>Web structure</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <div>
+            <h3>CSS</h3>
+            <p>Responsive interface styling</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <div>
+            <h3>UI Design</h3>
+            <p>Interface and user experience</p>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <div>
+            <h3>App Development</h3>
+            <p>Product building and iteration</p>
+          </div>
+        </article>
+
+      </div>
     </div>
   </section>
 
   <!-- PROJECTS -->
   <section class="section container" id="projects">
-    <div class="section-heading heading-row">
+
+    <div class="section-heading projects-heading">
+
       <div>
-        <p class="eyebrow">WHAT I'M BUILDING</p>
-        <h2>My <span>Projects</span></h2>
-        <p class="muted">Discover my apps, platforms and creative work.</p>
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Projects & <span>Experiments</span></h2>
+
+        <p class="section-intro">
+          A selection of products and ideas I have worked on
+          or am developing.
+        </p>
       </div>
-      <span class="project-label">THE CRITICX UNIVERSE</span>
+
+      <span class="section-chip">
+        <span class="status-dot"></span>
+        THE CRITICX UNIVERSE
+      </span>
+
     </div>
 
     <div class="projects-grid">
 
-      <!-- CRITICX TV -->
       <article class="project-card">
-        <div class="project-icon tv">▶</div>
-        <div class="project-type">ENTERTAINMENT</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-play"></i></div>
+          <span class="project-number">01 / 06</span>
+        </div>
+
+        <p class="project-category">ENTERTAINMENT</p>
         <h3>CriticX TV</h3>
-        <p>A live TV streaming app designed for mobile devices and Android TV.</p>
+
+        <p>
+          A live TV streaming app designed for mobile devices
+          and Android TV.
+        </p>
+
         <a class="project-link" href="https://criticxtv.online/"
-           target="_blank" rel="noopener noreferrer">Open Website <span>↗</span></a>
+          target="_blank" rel="noopener noreferrer">
+          Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
       </article>
 
-      <!-- CRITICX ARENA -->
       <article class="project-card">
-        <div class="project-icon arena">CX</div>
-        <div class="project-type">GAMING</div>
-        <h3>CRITICX ARENA</h3>
-        <p>A Free Fire tournament platform for players, competitions and gaming events.</p>
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-gamepad"></i></div>
+          <span class="project-number">02 / 06</span>
+        </div>
+
+        <p class="project-category">GAMING</p>
+        <h3>CriticX Arena</h3>
+
+        <p>
+          A Free Fire tournament platform for players,
+          competitions and gaming events.
+        </p>
+
         <a class="project-link" href="https://arena.criticx.live/"
-           target="_blank" rel="noopener noreferrer">Open App <span>↗</span></a>
+          target="_blank" rel="noopener noreferrer">
+          Open Platform <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
       </article>
 
-      <!-- CRITICX NIHONGO -->
       <article class="project-card">
-        <div class="project-icon nihongo">あ</div>
-        <div class="project-type">EDUCATION</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-language"></i></div>
+          <span class="project-number">03 / 06</span>
+        </div>
+
+        <p class="project-category">EDUCATION</p>
         <h3>CriticX Nihongo</h3>
-        <p>A Japanese language learning project designed for beginners studying Japanese.</p>
-        <a class="project-link" href="#contact">App Link Coming Soon <span>↗</span></a>
+
+        <p>
+          A Japanese language learning project designed
+          for beginners studying Japanese.
+        </p>
+
+        <span class="project-status">In Development</span>
       </article>
 
-      <!-- CRITICX SHORT VIDEO -->
       <article class="project-card">
-        <div class="project-icon video">▶</div>
-        <div class="project-type">SOCIAL</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-clapperboard"></i></div>
+          <span class="project-number">04 / 06</span>
+        </div>
+
+        <p class="project-category">SOCIAL</p>
         <h3>CriticX Short Video</h3>
-        <p>A short-video platform focused on creating, discovering and sharing content.</p>
+
+        <p>
+          A short-video platform focused on creating,
+          discovering and sharing content.
+        </p>
+
         <a class="project-link" href="https://criticx.live/"
-           target="_blank" rel="noopener noreferrer">Open Website <span>↗</span></a>
+          target="_blank" rel="noopener noreferrer">
+          Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
       </article>
 
-      <!-- MY CPI -->
       <article class="project-card">
-        <div class="project-icon">🎓</div>
-        <div class="project-type">EDUCATION & MANAGEMENT</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <span class="project-number">05 / 06</span>
+        </div>
+
+        <p class="project-category">EDUCATION & MANAGEMENT</p>
         <h3>My CPI</h3>
-        <p>A college class management application designed to help students manage class schedules and academic activities.</p>
-        <a class="project-link" href="#contact">
-          App Link Coming Soon <span>↗</span>
-        </a>
+
+        <p>
+          A college class management application designed
+          to help students manage class schedules and
+          academic activities.
+        </p>
+
+        <span class="project-status">In Development</span>
       </article>
 
-      <!-- BMI CALCULATOR -->
       <article class="project-card">
-        <div class="project-icon">⚖️</div>
-        <div class="project-type">HEALTH & FITNESS</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <span class="project-number">06 / 06</span>
+        </div>
+
+        <p class="project-category">UTILITY</p>
         <h3>BMI Calculator</h3>
-        <p>A simple BMI calculator application to calculate Body Mass Index based on height and weight.</p>
-        <a class="project-link" href="#contact">
-          Explore Project <span>↗</span>
-        </a>
+
+        <p>
+          A simple application that calculates Body Mass Index
+          based on height and weight.
+        </p>
+
+        <span class="project-status">Project Concept</span>
       </article>
 
     </div>
 
-    <p class="muted note">
-      Some projects are still in development. More links will be added as official releases become available.
+    <p class="projects-note">
+      <i class="fa-solid fa-circle-info"></i>
+      Some projects are still in development.
+      More official links will be added when available.
     </p>
+
   </section>
 
   <!-- JOURNEY -->
-  <section class="section container" id="journey">
-    <div class="section-heading">
-      <p class="eyebrow">THE ROAD AHEAD</p>
-      <h2>My <span>Journey</span></h2>
-    </div>
+  <section class="section section-soft" id="journey">
 
-    <div class="journey-grid">
+    <div class="container">
 
-      <div class="journey-item">
-        <span>01</span>
-        <div>
-          <h3>Education</h3>
-          <p class="muted">Diploma in Computer Science & Technology.</p>
-        </div>
-      </div>
+      <div class="section-heading">
+        <p class="eyebrow">WHAT SHAPES MY WORK</p>
+        <h2>My <span>Journey</span></h2>
 
-      <div class="journey-item">
-        <span>02</span>
-        <div>
-          <h3>App Development</h3>
-          <p class="muted">Learning, experimenting and building digital products.</p>
-        </div>
-      </div>
-
-      <div class="journey-item">
-        <span>03</span>
-        <div>
-          <h3>CriticX Outfitters</h3>
-          <p class="muted">Building a clothing and fashion brand with products, jerseys and creative collections.</p>
-        </div>
-      </div>
-
-      <div class="journey-item">
-        <span>04</span>
-        <div>
-          <h3>CriticX Mini Soccer League</h3>
-          <p class="muted">Organizing local mini-soccer tournaments and building a sports community.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- COMMUNITY -->
-  <section class="community-section" id="community">
-    <div class="container community-inner">
-
-      <div class="community-heading">
-        <p class="eyebrow">BEYOND CODING</p>
-        <h2>CriticX by <span>Asif</span></h2>
-        <p>
-          Creating content, sharing ideas, and building a community.
-          Follow my journey across social media.
+        <p class="section-intro">
+          A continuous process of learning, building
+          and exploring new opportunities.
         </p>
       </div>
 
-      <div class="community-cards">
+      <div class="timeline">
 
-        <!-- FACEBOOK PAGE -->
-        <a class="community-card facebook-card"
-           href="https://www.facebook.com/criticxbyasif"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="Visit CriticX by Asif Facebook Page">
-
-          <div class="community-icon">
-            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+        <article class="timeline-item">
+          <span class="timeline-index">01</span>
+          <div>
+            <p class="project-category">EDUCATION</p>
+            <h3>Computer Science & Technology</h3>
+            <p class="muted">
+              Pursuing a Diploma in Computer Science & Technology
+              at CPI Polytechnic.
+            </p>
           </div>
+        </article>
 
-          <h3>Facebook Page</h3>
-          <p>@criticxbyasif</p>
-
-          <span class="community-visit">
-            Visit Facebook Page <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-          </span>
-        </a>
-
-        <!-- YOUTUBE CHANNEL -->
-        <a class="community-card youtube-card"
-           href="https://www.youtube.com/@criticxbyasif"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="Visit CriticX by Asif YouTube Channel">
-
-          <div class="community-icon">
-            <i class="fab fa-youtube" aria-hidden="true"></i>
+        <article class="timeline-item">
+          <span class="timeline-index">02</span>
+          <div>
+            <p class="project-category">DEVELOPMENT</p>
+            <h3>Learning Through Building</h3>
+            <p class="muted">
+              Exploring app development and turning practical
+              ideas into digital products.
+            </p>
           </div>
+        </article>
 
-          <h3>YouTube Channel</h3>
-          <p>@criticxbyasif</p>
+        <article class="timeline-item">
+          <span class="timeline-index">03</span>
+          <div>
+            <p class="project-category">ENTREPRENEURSHIP</p>
+            <h3>Growing the CriticX Brand</h3>
+            <p class="muted">
+              Working across technology, creative projects,
+              products and digital communities.
+            </p>
+          </div>
+        </article>
 
-          <span class="community-visit">
-            Watch Videos & Shorts <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-          </span>
-        </a>
+        <article class="timeline-item">
+          <span class="timeline-index">04</span>
+          <div>
+            <p class="project-category">COMMUNITY</p>
+            <h3>CriticX Mini Soccer League</h3>
+            <p class="muted">
+              Organizing local mini-soccer tournaments
+              and building a sports community.
+            </p>
+          </div>
+        </article>
 
       </div>
     </div>
@@ -314,31 +519,40 @@
 
   <!-- CONTACT -->
   <section class="contact-section" id="contact">
+
     <div class="container contact-inner">
 
       <div>
-        <p class="eyebrow">LET'S CONNECT</p>
-        <h2>Have an idea? Let's build<br><span>something great.</span></h2>
-        <p class="muted">For collaborations, business inquiries or project discussions.</p>
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+
+        <h2>
+          Let's make something<br>
+          <span>meaningful.</span>
+        </h2>
+
+        <p class="contact-description">
+          For collaborations, business inquiries or project
+          discussions, feel free to reach out.
+        </p>
       </div>
 
-      <div class="actions">
+      <div class="contact-actions">
 
-        <a class="btn primary"
-           href="https://www.facebook.com/share/1CUaBNCbbM/"
-           target="_blank"
-           rel="noopener noreferrer">
-          <i class="fab fa-facebook-f"></i>&nbsp; Facebook ↗
+        <a class="btn btn-primary"
+          href="https://wa.me/8801406587836"
+          target="_blank" rel="noopener noreferrer">
+
+          <i class="fa-brands fa-whatsapp"></i>
+          Contact on WhatsApp
         </a>
 
-        <a class="btn secondary"
-           href="https://wa.me/8801406587836"
-           target="_blank"
-           rel="noopener noreferrer">
-          <i class="fab fa-whatsapp"></i>&nbsp; WhatsApp ↗
-        </a>
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Dhaka, Bangladesh
+        </p>
 
       </div>
+
     </div>
   </section>
 
@@ -346,10 +560,22 @@
 
 <!-- FOOTER -->
 <footer class="footer container">
-  <a href="#home" class="logo">A<span>.</span> ASIF ALI</a>
-  <p class="muted">Turning ideas into digital experiences.</p>
-  <small>© <span id="year"></span> Asif Ali</small>
-  <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+
+  <a href="#home" class="brand">
+    <span class="brand-mark">A<span>.</span></span>
+    <span class="brand-name">ASIF ALI</span>
+  </a>
+
+  <p>Designed with purpose. Built with curiosity.</p>
+
+  <small>
+    © <span id="year"></span> Asif Ali. All rights reserved.
+  </small>
+
+  <a href="#home" class="back-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
 </footer>
 
 <script src="script.js" defer></script>

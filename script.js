@@ -1,98 +1,51 @@
 
-const menuBtn = document.getElementById("menuBtn");
+const loader = document.getElementById("loader");
+const menuToggle = document.getElementById("menuToggle");
 const nav = document.getElementById("nav");
 
+// Page loader
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    loader.classList.add("hide");
+  }, 400);
+});
+
 // Mobile navigation
-if (menuBtn && nav) {
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("open");
+  menuToggle.classList.toggle("active");
+});
 
-  menuBtn.addEventListener("click", () => {
-
-    const isOpen = nav.classList.toggle("open");
-
-    menuBtn.setAttribute("aria-expanded", String(isOpen));
-
-    menuBtn.setAttribute(
-      "aria-label",
-      isOpen ? "Close navigation" : "Open navigation"
-    );
-
+document.querySelectorAll(".nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuToggle.classList.remove("active");
   });
+});
 
-  // Close menu after clicking a link
-  nav.querySelectorAll("a").forEach((link) => {
+document.addEventListener("click", event => {
+  if (!nav.contains(event.target) && !menuToggle.contains(event.target)) {
+    nav.classList.remove("open");
+    menuToggle.classList.remove("active");
+  }
+});
 
-    link.addEventListener("click", () => {
+// Dynamic year
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 
-      nav.classList.remove("open");
-
-      menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.setAttribute("aria-label", "Open navigation");
-
-    });
-
-  });
-
-  // Close menu when clicking outside
-  document.addEventListener("click", (event) => {
-
-    if (
-      !nav.contains(event.target) &&
-      !menuBtn.contains(event.target)
-    ) {
-
-      nav.classList.remove("open");
-
-      menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.setAttribute("aria-label", "Open navigation");
-
+// Scroll reveal animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
     }
-
   });
+}, {
+  threshold: 0.12
+});
 
-}
-
-// Automatic copyright year
-const yearElement = document.getElementById("year");
-
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
-}
-
-// Active navigation section
-const sections = document.querySelectorAll("main section[id]");
-const navLinks = document.querySelectorAll('#nav a[href^="#"]');
-
-if (
-  "IntersectionObserver" in window &&
-  sections.length &&
-  navLinks.length
-) {
-
-  const observer = new IntersectionObserver((entries) => {
-
-    entries.forEach((entry) => {
-
-      if (entry.isIntersecting) {
-
-        navLinks.forEach((link) => {
-
-          link.classList.toggle(
-            "active",
-            link.getAttribute("href") === `#${entry.target.id}`
-          );
-
-        });
-
-      }
-
-    });
-
-  }, {
-    rootMargin: "-35% 0px -55% 0px"
-  });
-
-  sections.forEach((section) => {
-    observer.observe(section);
-  });
-
-}
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
